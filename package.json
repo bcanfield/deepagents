@@ -1,0 +1,18 @@
+{
+  "name": "deepagents-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Example monorepo: a LangGraph deep agent (Python) + agent-chat-ui (Next.js)",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.5.1",
+  "scripts": {
+    "web": "pnpm --filter @deepagents/web",
+    "dev": "pnpm --filter @deepagents/web dev",
+    "build": "pnpm --filter @deepagents/web build",
+    "start": "pnpm --filter @deepagents/web start",
+    "lint": "pnpm --filter @deepagents/web lint",
+    "format": "pnpm --filter @deepagents/web format"
+  }
+}
