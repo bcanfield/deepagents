@@ -1,0 +1,7 @@
+# The agent reads/writes files here at runtime. Keep the committed skills and
+# memory, but ignore everything the agent creates.
+*
+!.gitignore
+!skills/
+!skills/**
+!AGENTS.md

@@ -8,12 +8,14 @@ https://docs.langchain.com/oss/python/deepagents/overview
 
 from __future__ import annotations
 
+from deepagents import SubAgent
+
 from deep_agent.prompts import RESEARCH_SUBAGENT_PROMPT
 from deep_agent.tools import internet_search
 
 # A dict-based ``SubAgent``. The main agent reads ``description`` to decide when
 # to delegate, so it should be action-oriented.
-research_subagent = {
+research_subagent: SubAgent = {
     "name": "research-agent",
     "description": (
         "Delegate in-depth, open-ended research questions to this agent. It "

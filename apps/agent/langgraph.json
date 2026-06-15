@@ -6,5 +6,12 @@
   },
   "env": ".env",
   "python_version": "3.11",
-  "image_distro": "wolfi"
+  "image_distro": "wolfi",
+  "http": {
+    "cors": {
+      "allow_origins": ["http://localhost:3000"],
+      "allow_methods": ["*"],
+      "allow_headers": ["*"]
+    }
+  }
 }
